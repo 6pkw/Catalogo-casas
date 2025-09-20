@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto - Las Praderas</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Contacto</h1>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Apartamentos</a></li>
+          <li><a href="casas.html">Casas</a></li>
+          <li><a href="lotes.html">Lotes</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="contacto">
+      <!-- INFO DE CONTACTO + MAPA -->
+      <section class="info-contacto">
+        <h2>Información de Contacto</h2>
+        <p>
+          <strong>Dirección:</strong> Tv. 19a #98-28 oficina 401, Chapinero,
+          Bogotá, Cundinamarca, Colombia
+        </p>
+        <p><strong>Teléfono:</strong> +57 3102132247</p>
+        <p><strong>Email:</strong> contacto@laspraderas.com</p>
+
+        <!-- MAPA ABAJO DE INFO -->
+        <div class="mapa">
+          <h2>Ubicación en el mapa</h2>
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.4862880071664!2d-74.05553622430823!3d4.685222895289758!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9bb711504681%3A0xb5c2d1efec7b216c!2sOficinas%20en%20Arriendo%20Bogot%C3%A1!5e0!3m2!1ses!2spe!4v1755960479587!5m2!1ses!2spe"
+              width="100%"
+              height="300"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- FORMULARIO -->
+      <section class="formulario-contacto">
+        <h2>Envíanos un mensaje</h2>
+        <form action="#" method="post">
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" required />
+
+          <label for="email">Correo electrónico:</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+          <button type="submit" class="btn">Enviar</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
